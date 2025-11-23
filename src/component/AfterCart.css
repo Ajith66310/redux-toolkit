@@ -1,0 +1,12 @@
+.increase-decrease{
+  display: flex;
+  justify-content:space-evenly;
+  align-items: center;
+}
+button{
+border: none;
+background-color:black;
+color: white;
+width: 30px;
+height: 20px;
+}
